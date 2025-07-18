@@ -18,8 +18,8 @@ GASP-ALS attempts to combine each system in a way that allows you to keep the ph
 
 ### Common How To's
 - [Adding Animation Overlays](Adding-Animation-Overlays)
-- Retargeting System to a Custom Skeleton
-- Creating a Mutable MetaHuman for GASPALS
+- [Adding Retargeted Skeletons](Adding-Retargeted-Skeletons)
+- [Adding Mutable MetaHumans](Adding-Mutable-MetaHumans)
 
 
 ### Further Reading
