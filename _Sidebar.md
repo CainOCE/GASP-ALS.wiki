@@ -2,7 +2,7 @@
 
 [Home](Home)
 
-### X Background
+### 📚 Background
 - [GASP Overview](GASP-‐-Game-Animation-Sample-Project---Overview)
 - [ALS Overview](ALS---Animation-Layering-System---Overview)
 
@@ -10,7 +10,7 @@
 - Adding Animation Overlays
 - Adding Retargeted Skeletons
 
-### X MetaHumans
+### 🧍 MetaHumans
 - [Overview](MetaHuman-Overview)
 - [Animator Guide](MetaHuman-Animator-Guide)
 
