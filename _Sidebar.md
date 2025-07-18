@@ -3,8 +3,8 @@
 [Home](Home)
 
 ### X Background
-- [Basics](Animation-Basics)
-- [Layering System](Animation-Layering-System)
+- [GASP](GASP---Game-Animation-Sample-Project)
+- [ALS](ALS---Animation-Layering-System)
 
 ### X MetaHumans
 - [Overview](MetaHuman-Overview)
