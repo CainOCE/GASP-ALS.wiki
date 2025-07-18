@@ -6,7 +6,7 @@
 - [GASP Overview](GASP-‐-Game-Animation-Sample-Project---Overview)
 - [ALS Overview](ALS---Animation-Layering-System---Overview)
 
-### X GASP-ALS
+### 🛠️ GASP-ALS
 - Adding Animation Overlays
 - Adding Retargeted Skeletons
 
@@ -15,6 +15,6 @@
 - [Animator Guide](MetaHuman-Animator-Guide)
 
 
-### X Mutables
+### 🎨 Mutables
 - [Overview](Mutables-Overview)
 - Adding Custom MetaHumans to the Mutable
