@@ -8,5 +8,5 @@ Welcome to the GASP-ALS wiki!
 
 ### Common How To's
 - Adding an Animation Overlay
-- Adding Customisable Metahumans with the Mutables Plugin.
-
+- Creating a Metahuman for GASPALS
+- Adding Mutables for GASPALS
