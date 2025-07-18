@@ -1,6 +1,6 @@
 [Home](Home)
 
-### Background
+### Project Background
 
 ### 🕹️ Animation
 - [Basics](Animation-Basics)
