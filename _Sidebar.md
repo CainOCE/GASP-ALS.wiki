@@ -9,12 +9,15 @@
 ### 🛠️ GASP-ALS
 - Adding Animation Overlays
 - Adding Retargeted Skeletons
+- Extending GASP-ALS Motions
 
 ### 🧍 MetaHumans
 - [Overview](MetaHuman-Overview)
-- [Animator Guide](MetaHuman-Animator-Guide)
-
+- Creating MetaHuman Presets
+- Facial Animations with Webcam LiveLink
+- Full body Animations with Webcam LiveLink
 
 ### 🎨 Mutables
 - [Overview](Mutables-Overview)
-- Adding Custom MetaHumans to the Mutable
+- Adding Custom MetaHumans to the Base Mutable
+- Adding Custom Clothing to the Base Mutable
