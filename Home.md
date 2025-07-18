@@ -9,17 +9,11 @@ Welcome to the GASP-ALS wiki!
 
 GASP-ALS attempts to combine each system in a way that allows you to keep the physically based rigs from GASP, and still allow for the impressive animation layering system found in ALS.
 
+### Common How To's
+- Adding an Animation Overlay
+- [TBD] Creating a Metahuman for GASPALS
+- [TBD] Adding Mutables for GASPALS
+
 ### Further Reading
 - What are [MetaHumans]()?
 - What is [Mutable]()?
-
-### Common How To's
-- Adding an Animation Overlay
-- [TBD] Creating a Metahuman for GASPALS
-- [TBD] Adding Mutables for GASPALS
-
-
-### Common How To's
-- Adding an Animation Overlay
-- [TBD] Creating a Metahuman for GASPALS
-- [TBD] Adding Mutables for GASPALS
