@@ -1,7 +1,7 @@
 Welcome to the GASP-ALS wiki!
 
 ## Common Questions:
-- What is [GASP](https://github.com/CainOCE/GASP-ALS/wiki/ALS-%E2%80%90-Animation-Layering-System-V4)?
+- What is [GASP](GASP-‐-Game-Animation-Sample-Project)?
 - What is [ALS](ALS-‐-Animation-Layering-System-V4)?
 - What are [MetaHumans]()?
 - What is [Mutable]()?
