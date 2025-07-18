@@ -18,4 +18,7 @@ GASP-ALS attempts to combine each system in a way that allows you to keep the ph
 - What are [MetaHumans]()?
 - What is [Mutable]()?
 
-### Upcoming Fixes
+### Known Issues
+
+- Key Events to be switched to Enhanced Input System
+- Allow for duplication of 'CBP_SandboxCharacter'
