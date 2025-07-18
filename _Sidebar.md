@@ -1,6 +1,6 @@
 [Home](Home)
 
-### Common Questions
+### Background
 
 ### 🕹️ Animation
 - [Basics](Animation-Basics)
