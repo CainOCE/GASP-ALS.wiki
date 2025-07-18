@@ -12,16 +12,17 @@ GASP-ALS attempts to combine each system in a way that allows you to keep the ph
 
 ### Known Issues
 
-- Key Events to be switched to Enhanced Input System
-- Allow for duplication of 'CBP_SandboxCharacter'
+- 'PreCMCTick' Component is cast reliant ['Hardcoded' to CBP_SandboxCharacter]
+- 'Hardcoded' key events to be switched to Enhanced Input System
 
 
 ### Common How To's
-- Adding an Animation Overlay
-- [TBD] Creating a Metahuman for GASPALS
-- [TBD] Adding Mutables for GASPALS
+- [Adding Animation Overlays](Adding-Animation-Overlays)
+- Retargeting System to a Custom Skeleton
+- Creating a Mutable MetaHuman for GASPALS
 
 
 ### Further Reading
-- What are [MetaHumans]()?
-- What is [Mutable]()?
+- What are [MetaHumans](MetaHumans-Overview)?
+- What is [Mutable](Mutable-Overview)?
+
